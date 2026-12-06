@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triple F Electronics | Repairs & Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Triple F <span>Electronics</span></div>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Toggle Menu">&#9776;</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html" class="active">Repairs & Contact</a></li>
+                <li><a href="index.html#products" class="cart-badge">Cart (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="section-title">Repair Services & Inquiries</h1>
+        
+        <!-- Two-Column Layout: Services Table + Contact Form -->
+        <div class="split-layout">
+            
+            <!-- Left Column: Repair Pricing Table -->
+            <section class="services-info">
+                <h2>Standard Repair Rates</h2>
+                <p>We fix phones, laptops, TVs, and home appliances. Diagnostics are completely free!</p>
+                
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Service Type</th>
+                            <th>Est. Turnaround</th>
+                            <th>Starting Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Phone Screen Replacement</td>
+                            <td>1 – 1 Hours</td>
+                            <td>KES 3,500</td>
+                        </tr>
+                        <tr>
+                            <td>Battery Replacement</td>
+                            <td>45 Mins</td>
+                            <td>KES 2,000</td>
+                        </tr>
+                        <tr>
+                            <td>Laptop OS & Software Setup</td>
+                            <td>2 Hours</td>
+                            <td>KES 1,500</td>
+                        </tr>
+                        <tr>
+                            <td>Charging Port Repair</td>
+                            <td>20 minutes</td>
+                            <td>KES 500</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="store-details">
+                    <h3>Visit or Reach Our Shop</h3>
+                    <p><strong>Location:</strong> Pamoja Estate, Kimumu, Eldoret</p>
+                    <p><strong>Hours:</strong> Open Daily, 9:00 AM – 9:00 PM</p>
+                    <p><strong>WhatsApp / Call:</strong> <a href="https://wa.me" target="_blank">+254 745 258 274</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:fernandezshams@gmail.com">fernandezshams@gmail.com</a></p>
+                </div>
+            </section>
+
+            <!-- Right Column: Interactive Booking Form -->
+            <section class="contact-form-section">
+                <h2>Send an Inquiry / Book Repair</h2>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" required placeholder="e.g., Jane Doe">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" required placeholder="e.g., 0712 345 678">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service-type">Inquiry Type</label>
+                        <select id="service-type">
+                            <option value="Repair">Device Repair</option>
+                            <option value="Purchase">Product Purchase</option>
+                            <option value="General">General Question</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Device Model & Issue / Message *</label>
+                        <textarea id="message" rows="4" required placeholder="Describe your device or item you are looking for..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary full-width">Submit Request</button>
+                    <p id="form-feedback" class="feedback-msg"></p>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Triple F Electronics — Pamoja Estate, Kimumu, Eldoret</p>
+        <p>Open Daily: 9:00 AM – 9:00 PM | WhatsApp: <a href="https://wa.me" target="_blank" class="footer-link">+254 745 258 274</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
