@@ -42,12 +42,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
     updateCartUI();
 
-    // 3. Add to Cart Buttons
+    // 3. Add to Cart Buttons (Reads actual displayed price automatically)
     const addButtons = document.querySelectorAll('.add-to-cart');
     addButtons.forEach(button => {
         button.addEventListener('click', () => {
-            const name = button.getAttribute('data-name');
-            const price = parseInt(button.getAttribute('data-price')) || 0;
+            const card = button.closest('.card');
+            
+            // Get product title from the card's <h3> or data-name
+            const name = card ? card.querySelector('h3').textContent.trim() : button.getAttribute('data-name');
+            
+            // Extract numbers directly from the displayed <p class="price">
+            let price = 0;
+            if (card && card.querySelector('.price')) {
+                const priceText = card.querySelector('.price').textContent;
+                price = parseInt(priceText.replace(/[^0-9]/g, ''), 10) || 0;
+            } else {
+                price = parseInt(button.getAttribute('data-price'), 10) || 0;
+            }
 
             cart.push({ name, price });
             localStorage.setItem('tripleFCartItems', JSON.stringify(cart));
@@ -111,7 +122,8 @@ document.addEventListener('DOMContentLoaded', () => {
             });
             message += `\nTotal: KES ${total.toLocaleString()}`;
 
-            const whatsappUrl = `https://wa.me{encodeURIComponent(message)}`;
+            // Universal WhatsApp send link (works on both PC WhatsApp Web and Mobile)
+            const whatsappUrl = `https://whatsapp.com{encodeURIComponent(message)}`;
             window.open(whatsappUrl, '_blank');
         });
     }
