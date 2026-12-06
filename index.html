@@ -15,7 +15,7 @@
             <ul class="nav-links" id="nav-links">
                 <li><a href="index.html" class="active">Home</a></li>
                 <li><a href="services.html">Repairs & Contact</a></li>
-                <li><a href="#products" class="cart-badge">Cart (<span id="cart-count">0</span>)</a></li>
+                <li><a href="#" id="open-cart" class="cart-badge">Cart (<span id="cart-count">0</span>)</a></li>
             </ul>
         </nav>
     </header>
@@ -44,7 +44,7 @@
                     <h3>Smartphone Pro X</h3>
                     <p>128GB Storage, 5G Ready, Dual Camera System with 1-Year Warranty.</p>
                     <p class="price">KES 35,000</p>
-                    <button class="btn btn-primary add-to-cart" data-name="Smartphone Pro X">Add to Inquiry Cart</button>
+                    <button class="btn btn-primary add-to-cart" data-name="Smartphone Pro X" data-price="35000">Add to Inquiry Cart</button>
                 </article>
 
                 <!-- Product 2 -->
@@ -53,7 +53,7 @@
                     <h3>UltraBook Laptop 14"</h3>
                     <p>Core i5, 16GB RAM, 512GB SSD. Ideal for students and professionals.</p>
                     <p class="price">KES 62,500</p>
-                    <button class="btn btn-primary add-to-cart" data-name="UltraBook Laptop">Add to Inquiry Cart</button>
+                    <button class="btn btn-primary add-to-cart" data-name="UltraBook Laptop" data-price="62,500">Add to Inquiry Cart</button>
                 </article>
 
                 <!-- Product 3 -->
@@ -62,7 +62,7 @@
                     <h3>Noise-Canceling Headphones</h3>
                     <p>Wireless Bluetooth 5.3 with 30-hour battery life and deep bass.</p>
                     <p class="price">KES 4,800</p>
-                    <button class="btn btn-primary add-to-cart" data-name="Wireless Headphones">Add to Inquiry Cart</button>
+                    <button class="btn btn-primary add-to-cart" data-name="Wireless Headphones" data-price="4,800">Add to Inquiry Cart</button>
                 </article>
 
                 <!-- Product 4 -->
@@ -71,7 +71,7 @@
                     <h3>65W Fast GaN Charger</h3>
                     <p>Universal USB-C fast charging adapter for laptops and phones.</p>
                     <p class="price">KES 2,500</p>
-                    <button class="btn btn-primary add-to-cart" data-name="65W Fast Charger">Add to Inquiry Cart</button>
+                    <button class="btn btn-primary add-to-cart" data-name="65W Fast Charger"data-price="2,500">Add to Inquiry Cart</button>
                 </article>
 
             </div>
@@ -101,6 +101,20 @@
         <p>&copy; 2026 Triple F Electronics — Pamoja Estate, Kimumu, Eldoret</p>
         <p>Open Daily: 9:00 AM – 9:00 PM | WhatsApp: <a href="https://wa.me" target="_blank" class="footer-link">+254 745 258 274</a></p>
     </footer>
+      
+    <!-- Interactive Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-cart">&times;</span>
+            <h2>Your Inquiry Cart</h2>
+            <ul id="cart-items-list" class="cart-list"></ul>
+            <p class="cart-total">Total: KES <span id="cart-total-price">0</span></p>
+            <div class="modal-buttons">
+                <button id="clear-cart" class="btn btn-secondary-dark">Clear Cart</button>
+                <button id="whatsapp-order" class="btn btn-primary">Order on WhatsApp</button>
+            </div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
