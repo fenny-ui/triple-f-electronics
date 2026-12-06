@@ -123,8 +123,9 @@ document.addEventListener('DOMContentLoaded', () => {
             message += `\nTotal: KES ${total.toLocaleString()}`;
 
             // Universal WhatsApp send link (works on both PC WhatsApp Web and Mobile)
-            const whatsappUrl = `https://whatsapp.com{encodeURIComponent(message)}`;
-            window.open(whatsappUrl, '_blank');
+            const whatsappUrl = "https://whatsapp.com" + encodeURIComponent(message);
+            window.open(whatsappUrl, "_blank");
+
         });
     }
 
